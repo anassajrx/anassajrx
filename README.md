@@ -64,10 +64,10 @@ Upload several PDFs, ask a question, and get an answer **grounded in your docume
 
 | Role | What I worked on | When |
 |:--|:--|:--|
-| **SAP Technical Consultant** | Integration (CPI) and ABAP | Aug&nbsp;2025&nbsp;–&nbsp;now |
-| **Deloitte**, intern | AI assessment platform with RAG and multi-agent evaluation | Feb&nbsp;–&nbsp;Jul&nbsp;2025 |
-| **AL-KHAWARIZMI Program**, intern | Diabot, an AI chatbot for diabetes management, on GCP | Jul&nbsp;–&nbsp;Sep&nbsp;2024 |
-| **Digital Development Agency**, intern | Web app to monitor partners on Morocco's national interoperability platform | Jul&nbsp;–&nbsp;Sep&nbsp;2023 |
+| **SAP Technical Consultant** | Integration (CPI) and ABAP | Aug&nbsp;2025&nbsp;to&nbsp;now |
+| **Deloitte**, intern | AI assessment platform with RAG and multi-agent evaluation | Feb&nbsp;to&nbsp;Jul&nbsp;2025 |
+| **AL-KHAWARIZMI Program**, intern | Diabot, an AI chatbot for diabetes management, on GCP | Jul&nbsp;to&nbsp;Sep&nbsp;2024 |
+| **Digital Development Agency**, intern | Web app to monitor partners on Morocco's national interoperability platform | Jul&nbsp;to&nbsp;Sep&nbsp;2023 |
 
 ## Certifications
 
