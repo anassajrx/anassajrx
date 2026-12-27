@@ -1,11 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Anass Bengmah, Software Engineer" src="assets/header-light.svg" width="100%">
+  <img alt="Anass Bengmah, Software Engineer, SAP Integration and AI" src="assets/header-light.svg" width="100%">
 </picture>
 
 <br>
 
-I'm a software engineer who turns AI models into tools people can actually use. Lately that means cloning voices in Moroccan Darija, editing videos automatically, and making SAP integrations readable.
+I'm a software engineer from **ENSIAS**, based in Casablanca. By day I build the integrations that let **SAP S/4HANA** talk to other systems. The rest of the time I turn **AI models** into tools people can actually use.
+
+<p>
+  <a href="https://linkedin.com/in/anass-bengmah"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:anass.bengmah@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-1f883d?style=for-the-badge"></a>
+  <a href="https://www.instagram.com/anass.savvy/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-24292f?style=for-the-badge"></a>
+</p>
 
 ## Selected work
 
@@ -54,15 +60,32 @@ Upload several PDFs, ask a question, and get an answer **grounded in your docume
 
 **Also:** [Wallet Cards](https://github.com/anassajrx/wallet-cards), digital loyalty cards for cafés, built with Next.js and Supabase.
 
+## Experience
+
+| Role | What I worked on | When |
+|:--|:--|:--|
+| **SAP Technical Consultant** | Integration (CPI) and ABAP | Aug&nbsp;2025&nbsp;–&nbsp;now |
+| **Deloitte**, intern | AI assessment platform with RAG and multi-agent evaluation | Feb&nbsp;–&nbsp;Jul&nbsp;2025 |
+| **AL-KHAWARIZMI Program**, intern | Diabot, an AI chatbot for diabetes management, on GCP | Jul&nbsp;–&nbsp;Sep&nbsp;2024 |
+| **Digital Development Agency**, intern | Web app to monitor partners on Morocco's national interoperability platform | Jul&nbsp;–&nbsp;Sep&nbsp;2023 |
+
+## Certifications
+
+**SAP:** Integration Developer · Generative AI Developer · Back-End Developer, ABAP Cloud · Low-Code/No-Code Developer, SAP Build<br>
+**IBM:** Big Data Engineer &nbsp; **Google Cloud:** Generative AI
+
 ## Toolbox
+
+**SAP:** CPI, Integration Suite, S/4HANA, ABAP, BTP, Groovy, XSLT<br>
+**AI:** RAG, AutoGen, LangChain, pgvector, FastAPI
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,supabase,postgres,java,php,laravel,git,githubactions,vercel&theme=dark">
-    <img alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Supabase, PostgreSQL, Java, PHP, Laravel, Git, GitHub Actions, Vercel" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,supabase,postgres,java,php,laravel,git,githubactions,vercel&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,express,php,laravel,postgres,docker,kubernetes,azure,gcp,git&theme=dark">
+    <img alt="Python, TypeScript, JavaScript, React, Next.js, Express, PHP, Laravel, PostgreSQL, Docker, Kubernetes, Azure, Google Cloud, Git" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,express,php,laravel,postgres,docker,kubernetes,azure,gcp,git&theme=light">
   </picture>
 </p>
 
 ## Let's talk
 
-I'm open to new opportunities. Reach me by [email](mailto:anass.bengmah@gmail.com), or follow [@anass.savvy](https://www.instagram.com/anass.savvy/) on Instagram, where I explain AI and tech in Darija.
+I'm open to new opportunities. Message me on [LinkedIn](https://linkedin.com/in/anass-bengmah) or by [email](mailto:anass.bengmah@gmail.com). I also explain AI and tech in Darija on Instagram, at [@anass.savvy](https://www.instagram.com/anass.savvy/).
