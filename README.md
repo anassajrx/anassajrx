@@ -108,8 +108,8 @@ Drop in an SAP Cloud Integration iFlow and explore it as an **interactive, anima
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,express,php,laravel,postgres,docker,kubernetes,azure,gcp,git&theme=dark">
-    <img alt="Python, TypeScript, JavaScript, React, Next.js, Express, PHP, Laravel, PostgreSQL, Docker, Kubernetes, Azure, Google Cloud, Git" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,express,php,laravel,postgres,docker,kubernetes,azure,gcp,git&theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+    <img alt="Python, TypeScript, JavaScript, React, Next.js, Express, PHP, Laravel, PostgreSQL, Docker, Kubernetes, Azure, Google Cloud, Git" src="assets/toolbox-light.svg">
   </picture>
 </p>
 
